@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  transition: background-color 0.4s ease;
+  font-family: Arial;
+}
+
+.menu button:hover {
+  margin: 20px;
+background:red;
+}
+
+.tab {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  margin-right: 5px;
+  background: #ddd;
+}
+
+.tab active {
+  background: black;
+  color: white;
+}
+  <title>Menu Color Change</title>
+  
+</style>
+</head>
+<body>
+
+  <div class="menu">
+    <button class="tab" data-color="lightblue">Home</button>
+    <button class="tab" data-color="lightgreen">About</button>
+    <button class="tab" data-color="lightcoral">Contact</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tabs Example</title>
+  <style>
+    .tab button {
+      padding: 10px;
+      cursor: pointer;
+      border: none;
+      background: lightgray;
+      color: green;
+    }
+
+    .tab button:hover   {
+      background: gray;
+      color: white;
+    }
+
+    .tabcontent {
+      display: none;
+      padding: 10px;
+      border: 1px solid #ccc;
+      background-color: red;
+    }
+    .tabcontent h3{
+        background-color: red;
+    }
+    h1{
+        color: blue;
+        
+    }
+    .chr{
+      color: blueviolet;
+    }
+    .noe{
+      color:aqua
+    }
+    
+    
+
+    
+    
+  </style>
+</head>
+
+<body>
+    <h1><marquee><i><u><span class="ish">ishimwe</span> <span class="noe">noella<span class="chr">christine</span> </u></i></marquee></h1>
+
+<h2>Tabs Example</h2>
+
+<div class="tab">
+  <button onclick="openTab('London')">London</button>
+  <button onclick="openTab('Paris')">Paris</button>
+  <button onclick="openTab('Kigali')">Kigali</button>
+</div>
+
+<div id="London" class="tabcontent">
+  <h3>London</h3>
+  <p>London is the capital of England.</p>
+  <p>It is the most populous city in the United Kingdom.</p>
+</div>
+
+
+<div id="Paris" class="tabcontent">
+  <h3>Paris</h3>
+  <p>Paris is the capital of France.</p>
+</div>
+
+<div id="Kigali" class="tabcontent">
+  <h3>Kigali</h3>
+  <p>Kigali is the capital of Rwanda.</p>
+</div>
+
+<script>
+function openTab(cityName) {
+
+  let i, tabcontent;
+
+  tabcontent = document.getElementsByClassName("tabcontent");
+
+  for (i = 0; i < tabcontent.length; i++) {
+    tabcontent[i].style.display = "none";
+  }
+
+  document.getElementById(cityName).style.display = "block";
+}
+</script>
+
+
+</body>
+</html>
